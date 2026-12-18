@@ -5,10 +5,10 @@
 #include "building/storage.h"
 #include "map/point.h"
 
-#define FULL_WAREHOUSE 32
-#define THREEQ_WAREHOUSE 24
-#define HALF_WAREHOUSE 16
-#define QUARTER_WAREHOUSE 8
+#define FULL_WAREHOUSE 320
+#define THREEQ_WAREHOUSE 240
+#define HALF_WAREHOUSE 160
+#define QUARTER_WAREHOUSE 80
 
 enum {
   WAREHOUSE_REMOVING_RESOURCE = 0,
