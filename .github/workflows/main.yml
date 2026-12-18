@@ -13,7 +13,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          
+           - name: Windows MSVC x64
+             cache-key: msvc
+             COMPILER: msvc
+             SDL_VERSION: 2.32.10
+             SDL_MIXER_VERSION: 2.8.2   
     name: ${{ matrix.name }}
     runs-on: ${{ matrix.os }}
     env:
