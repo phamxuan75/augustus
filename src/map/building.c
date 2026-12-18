@@ -175,16 +175,16 @@ void map_building_get_health(const building *b, int grid_offset, int *current, i
     int max_hp = BUILDING_HP;
     switch (b->type) {
         case BUILDING_WALL:
-            max_hp = WALL_HP;
+            max_hp = 999999;
             break;
         case BUILDING_TOWER:
         case BUILDING_GATEHOUSE:
-            max_hp = GATEHOUSE_HP;
+            max_hp = 999999;
             break;
         case BUILDING_WATCHTOWER:
         case BUILDING_PALISADE:
         case BUILDING_PALISADE_GATE:
-            max_hp = PALISADE_HP;
+            max_hp = 999999;
             break;
         default:
             break;
