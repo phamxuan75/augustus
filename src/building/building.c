@@ -45,7 +45,7 @@
 #include "map/routing_terrain.h"
 #include "map/terrain.h"
 #include "map/tiles.h"
-
+ 
 #define BUILDING_ARRAY_SIZE_STEP 2000
 
 static struct {
