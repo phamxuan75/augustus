@@ -53,7 +53,7 @@ static struct {
     building *first_of_type[BUILDING_TYPE_MAX];
     building *last_of_type[BUILDING_TYPE_MAX];
 } data;
-
+ 
 static struct {
     int created_sequence;
     int incorrect_houses;
