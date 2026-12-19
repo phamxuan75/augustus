@@ -3,7 +3,7 @@
 
 #include "core/buffer.h"
 
-#define MAX_ENEMY_ARMIES 500
+#define MAX_ENEMY_ARMIES 375
 
 typedef struct {
     int formation_id;
