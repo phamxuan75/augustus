@@ -4,7 +4,7 @@
 #include "game/resource.h"
 
 #define MAX_DISTANCE 40
-#define MAX_FOOD 1200
+#define MAX_FOOD 4800
 
 int building_mess_hall_get_storage_destination(building *mess_hall)
 {
