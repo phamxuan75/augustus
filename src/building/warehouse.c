@@ -22,7 +22,7 @@
 #define INFINITE 10000
 #define MIN(a, b) ((a) < (b) ? (a) : (b))
 #define MAX(a, b) ((a) > (b) ? (a) : (b))
-#define MAX_CARTLOADS_PER_SPACE 40
+#define MAX_CARTLOADS_PER_SPACE 4
 
 static void building_warehouse_space_set_image(building *space, int resource);
 
