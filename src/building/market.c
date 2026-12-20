@@ -111,7 +111,7 @@ void building_market_fill_markets(void)
             if (!resource_is_inventory(r)) {
                 continue;
             }
-            market->resources[r] = 2000;
+            market->resources[r] = 20000;
         }
     }
 }
