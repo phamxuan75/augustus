@@ -52,6 +52,7 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .sound_type = FIGURE_SOUND_PREFECT,
         .max_damage = 50,
         .attack_value = 5,
+        .defense_value = 1,
     },
     [FIGURE_FORT_JAVELIN] = {
         .category = FIGURE_CATEGORY_ARMED | FIGURE_CATEGORY_CITIZEN,
@@ -66,14 +67,14 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .sound_type = FIGURE_SOUND_TROOP,
         .max_damage = 220,
         .attack_value = 8,
-        .defense_value = 10,
+        .defense_value = 2,
     },
     [FIGURE_FORT_LEGIONARY] = {
         .category = FIGURE_CATEGORY_ARMED | FIGURE_CATEGORY_CITIZEN,
         .sound_type = FIGURE_SOUND_TROOP,
-        .max_damage = 250,
+        .max_damage = 350,
         .attack_value = 10,
-        .defense_value = 20,
+        .defense_value = 3,
         .missile_attack_value = 2,
         .missile_delay = 150,
     },
@@ -457,8 +458,9 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
     [FIGURE_WATCHMAN] = {
         .category = FIGURE_CATEGORY_ARMED | FIGURE_CATEGORY_CITIZEN,
         .sound_type = FIGURE_SOUND_TROOP,
-        .max_damage = 50,
+        .max_damage = 150,
         .attack_value = 6,
+        .defense_value = 1,
         .missile_attack_value = 6,
         .missile_delay = 50,
     },
@@ -509,9 +511,9 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
     },
     [FIGURE_FORT_INFANTRY] = {
         .category = FIGURE_CATEGORY_ARMED | FIGURE_CATEGORY_CITIZEN,
-        .max_damage = 110,
+        .max_damage = 310,
         .attack_value = 8,
-        .defense_value = 10,
+        .defense_value = 3,
         .missile_defense_value = 2,
     },
     [FIGURE_BEGGAR] = {
@@ -526,6 +528,7 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .attack_value = 6,
         .missile_attack_value = 20,
         .missile_delay = 50,
+        .defense_value = 1,
     },
     [FIGURE_ENEMY_CATAPULT] = {
         .category = FIGURE_CATEGORY_HOSTILE,
