@@ -19,8 +19,8 @@
 #include "map/terrain.h"
 #include "sound/effect.h"
 
-#define BALLISTA_RANGE 25
-#define WATCHTOWER_RANGE 22
+#define BALLISTA_RANGE 35
+#define WATCHTOWER_RANGE 25
 
 static const int BALLISTA_FIRING_OFFSETS[] = {
     0, 1, 2, 3, 4, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0,
