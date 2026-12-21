@@ -5,7 +5,7 @@
 #include "figure/type.h"
 
 #define MAX_LEGIONS 20
-#define MAX_FORMATION_FIGURES 25
+#define MAX_FORMATION_FIGURES 16
 
 #define NATIVE_FORMATION 0
 
@@ -40,7 +40,7 @@ enum {
     FORMATION_ENEMY_DOUBLE_LINE = 10,
     FORMATION_ENEMY_WIDE_COLUMN = 11,
     FORMATION_ENEMY12 = 12,
-    FORMATION_MAX = 13
+    FORMATION_MAX = 15
 };
 
 typedef struct {
