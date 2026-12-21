@@ -6,13 +6,13 @@
 
 // make sure to update src/window/building/distribution.c so the number renders correctly
 #define FULL_GRANARY 320
-#define GRANARY_280
+#define GRANARY_28 280
 #define THREEQUARTERS_GRANARY 240
-#define GRANARY_200
+#define GRANARY_20 200
 #define HALF_GRANARY 160
-#define GRANARY_120
+#define GRANARY_12 120
 #define QUARTER_GRANARY 80
-#define GRANARY_40
+#define GRANARY_4 40
 
 enum {
   GRANARY_TASK_NONE = -1,
