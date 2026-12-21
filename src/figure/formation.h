@@ -4,7 +4,7 @@
 #include "core/buffer.h"
 #include "figure/type.h"
 
-#define MAX_LEGIONS 20
+#define MAX_LEGIONS 40
 #define MAX_FORMATION_FIGURES 16
 
 #define NATIVE_FORMATION 0
