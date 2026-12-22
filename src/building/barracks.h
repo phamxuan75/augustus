@@ -4,7 +4,7 @@
 #include "building/building.h"
 #include "map/point.h"
 
-#define MAX_WEAPONS_BARRACKS 4
+#define MAX_WEAPONS_BARRACKS 10
 
 int building_get_barracks_for_weapon(int x, int y, int resource, int road_network_id, map_point *dst);
 
