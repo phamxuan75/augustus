@@ -74,7 +74,7 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .sound_type = FIGURE_SOUND_TROOP,
         .max_damage = 150,
         .attack_value = 10,
-        .defense_value = 3,
+        .defense_value = 10,
         .missile_attack_value = 2,
         .missile_delay = 150,
     },
@@ -513,7 +513,7 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .category = FIGURE_CATEGORY_ARMED | FIGURE_CATEGORY_CITIZEN,
         .max_damage = 150,
         .attack_value = 8,
-        .defense_value = 2,
+        .defense_value = 10,
         .missile_defense_value = 2,
     },
     [FIGURE_BEGGAR] = {
