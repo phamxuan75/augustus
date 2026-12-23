@@ -192,10 +192,10 @@ int building_barracks_create_soldier(building *barracks, int x, int y)
                 f->destination_y = road.y;
                 f->destination_grid_offset = map_grid_offset(f->destination_x, f->destination_y);
             } else {
-                f->action_state = FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT;
+                f->action_state = m->is_at_fort ? FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT : FIGURE_ACTION_83_SOLDIER_GOING_TO_STANDARD;
             }
-        } else {
-            f->action_state = FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT;
+            } else {
+                f->action_state = m->is_at_fort ? FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT : FIGURE_ACTION_83_SOLDIER_GOING_TO_STANDARD;
         }
         if (m->num_figures == MAX_FORMATION_FIGURES - 1) {
             m->legion_recruit_type = LEGION_RECRUIT_NONE;
