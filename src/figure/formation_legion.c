@@ -416,7 +416,7 @@ void formation_legion_update(void)
                 formation_record_fight(m);
             }
         }
-        if (formation_has_low_morale(m)) {
+        if (0) {
             // flee back to fort
             for (int n = 0; n < MAX_FORMATION_FIGURES; n++) {
                 figure *f = figure_get(m->figures[n]);
