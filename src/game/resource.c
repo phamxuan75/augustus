@@ -83,8 +83,8 @@ static resource_data resource_info_defaults[RESOURCE_ALL] = {
     [RESOURCE_WEAPONS]    = { .type = RESOURCE_WEAPONS,    .xml_attr_name = "weapons",     .flags = RESOURCE_FLAG_STORABLE,                       .industry = BUILDING_WEAPONS_WORKSHOP,   .production_per_month = 200,  .default_trade_price = { 250, 180 } },
     [RESOURCE_CONCRETE]   = { .type = RESOURCE_CONCRETE,   .xml_attr_name = "concrete",    .flags = RESOURCE_FLAG_NONE,                           .industry = BUILDING_CONCRETE_MAKER,     .production_per_month = 200 },
     [RESOURCE_BRICKS]     = { .type = RESOURCE_BRICKS,     .xml_attr_name = "bricks",      .flags = RESOURCE_FLAG_STORABLE,                       .industry = BUILDING_BRICKWORKS,         .production_per_month = 100,  .default_trade_price = { 200, 150 } },
-    [RESOURCE_DENARII]    = { .type = RESOURCE_DENARII,    .xml_attr_name = "denarii",     .industry = BUILDING_CITY_MINT, .production_per_month = 1000 },
-    [RESOURCE_TROOPS]     = { .type = RESOURCE_TROOPS,     .xml_attr_name = "troops",      .industry = BUILDING_BARRACKS,  .production_per_month = 2000 }
+    [RESOURCE_DENARII]    = { .type = RESOURCE_DENARII,    .xml_attr_name = "denarii",     .industry = BUILDING_CITY_MINT, .production_per_month = 500 },
+    [RESOURCE_TROOPS]     = { .type = RESOURCE_TROOPS,     .xml_attr_name = "troops",      .industry = BUILDING_BARRACKS,  .production_per_month = 200 }
 };
 
 static resource_data resource_info[RESOURCE_ALL];
