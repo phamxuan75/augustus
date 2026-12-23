@@ -431,7 +431,7 @@ int formation_get_max_legions(void)
     if (game_cheat_extra_legions()) {
         return MAX_LEGIONS + 14;
     } else if (building_monument_working(BUILDING_GRAND_TEMPLE_MARS)) {
-        return MAX_LEGIONS + 4;
+        return MAX_LEGIONS + 32;
     } else {
         return MAX_LEGIONS;
     }
@@ -670,7 +670,6 @@ void formation_set_home(formation *m, int x, int y)
 
 void formation_retreat(formation *m)
 {
-    return;
     m->months_low_morale = 100;
 }
 
