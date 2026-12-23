@@ -171,8 +171,13 @@ static int get_closest_military_academy(const building *fort)
 
 int building_barracks_create_soldier(building *barracks, int x, int y)
 {
-    int formation_id = get_closest_legion_needing_soldiers(barracks);
-    if (formation_id > 0) {
+    int created = 0;
+    for (int spawn = 0; spawn < 20; spawn++) {
+        int formation_id = get_closest_legion_needing_soldiers(barracks);
+        if (formation_id <= 0) {
+            break;
+        }
+        created = 1;
         formation *m = formation_get(formation_id);
         figure *f = figure_create(m->figure_type, x, y, DIR_0_TOP);
         f->formation_id = formation_id;
@@ -183,7 +188,7 @@ int building_barracks_create_soldier(building *barracks, int x, int y)
             }
         }
         int academy_id = get_closest_military_academy(building_get(m->building_id));
-            if (academy_id) {
+        if (academy_id) {
             map_point road;
             building *academy = building_get(academy_id);
             if (map_has_road_access(academy->x, academy->y, academy->size, &road)) {
@@ -207,6 +212,13 @@ int building_barracks_create_soldier(building *barracks, int x, int y)
         } else {
             f->action_state = FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT;
         }
+        if (m->num_figures == MAX_FORMATION_FIGURES - 1) {
+            m->legion_recruit_type = LEGION_RECRUIT_NONE;
+        }
+        formation_calculate_figures();
+    }
+    return created;
+}
 
         if (m->num_figures == MAX_FORMATION_FIGURES - 1) {
             m->legion_recruit_type = LEGION_RECRUIT_NONE;
