@@ -490,17 +490,17 @@ void formation_update_morale_after_death(formation *m)
     int pct_dead = calc_percentage(1, m->num_figures + 1);
     int morale;
     if (pct_dead < 8) {
-        morale = -4;
+        morale = 0;
     } else if (pct_dead < 10) {
-        morale = -6;
+        morale = 0;
     } else if (pct_dead < 14) {
-        morale = -8;
+        morale = 0;
     } else if (pct_dead < 20) {
-        morale = -10;
+        morale = 0;
     } else if (pct_dead < 30) {
-        morale = -12;
+        morale = 0;
     } else {
-        morale = -16;
+        morale = 0;
     }
     formation_change_morale(m, morale);
 }
@@ -565,7 +565,7 @@ static void update_morale_for_mess_hall(void)
 
         // well-fed bonus
         if (city_data.mess_hall.food_stress_cumulative < 3) {
-            max_morale += 5;
+            max_morale += 50;
         }
 
         // hungry soldiers morale penalty
@@ -670,7 +670,8 @@ void formation_set_home(formation *m, int x, int y)
 
 void formation_retreat(formation *m)
 {
-    m->months_low_morale = 1;
+    return;
+    m->months_low_morale = 100;
 }
 
 static void clear_figures(void)
