@@ -480,18 +480,27 @@ void figure_soldier_action(figure *f)
                 }
             }
             break;
-        case FIGURE_ACTION_85_SOLDIER_GOING_TO_MILITARY_ACADEMY:
+            case FIGURE_ACTION_85_SOLDIER_GOING_TO_MILITARY_ACADEMY:
             m->has_military_training = 1;
             f->formation_at_rest = 1;
             figure_movement_move_ticks_with_percentage(f, speed_factor, speed_factor_percentage);
             if (f->direction == DIR_FIGURE_AT_DESTINATION) {
-                f->action_state = FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT;
+                if (m->is_at_fort) {
+                    f->action_state = FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT;
+            } else {
+                    f->action_state = FIGURE_ACTION_83_SOLDIER_GOING_TO_STANDARD;
+                    f->destination_x = m->standard_x;
+                    f->destination_y = m->standard_y;
+                    f->destination_grid_offset = map_grid_offset(f->destination_x, f->destination_y);
+                    figure_route_remove(f);
+                }
             } else if (f->direction == DIR_FIGURE_REROUTE) {
                 figure_route_remove(f);
             } else if (f->direction == DIR_FIGURE_LOST) {
                 f->state = FIGURE_STATE_DEAD;
             }
             break;
+
         case FIGURE_ACTION_86_SOLDIER_MOPPING_UP:
             f->formation_at_rest = 0;
             if (find_mop_up_target(f)) {
