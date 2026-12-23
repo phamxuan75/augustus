@@ -62,7 +62,7 @@ void formation_legion_update_recruit_status(building *fort)
 {
     formation *m = formation_get(fort->formation_id);
     m->legion_recruit_type = LEGION_RECRUIT_NONE;
-    if (!m->is_at_fort || m->cursed_by_mars || m->num_figures == m->max_figures) {
+    if (m->cursed_by_mars || m->num_figures == m->max_figures) {
         return;
     }
     if (m->num_figures < m->max_figures) {
