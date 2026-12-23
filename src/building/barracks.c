@@ -183,7 +183,7 @@ int building_barracks_create_soldier(building *barracks, int x, int y)
             }
         }
         int academy_id = get_closest_military_academy(building_get(m->building_id));
-        if (academy_id) {
+            if (academy_id) {
             map_point road;
             building *academy = building_get(academy_id);
             if (map_has_road_access(academy->x, academy->y, academy->size, &road)) {
@@ -191,12 +191,23 @@ int building_barracks_create_soldier(building *barracks, int x, int y)
                 f->destination_x = road.x;
                 f->destination_y = road.y;
                 f->destination_grid_offset = map_grid_offset(f->destination_x, f->destination_y);
+            } else if (!m->is_at_fort) {
+                f->action_state = FIGURE_ACTION_83_SOLDIER_GOING_TO_STANDARD;
+                f->destination_x = m->standard_x;
+                f->destination_y = m->standard_y;
+                f->destination_grid_offset = map_grid_offset(f->destination_x, f->destination_y);
             } else {
-                f->action_state = m->is_at_fort ? FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT : FIGURE_ACTION_83_SOLDIER_GOING_TO_STANDARD;
+                f->action_state = FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT;
             }
-            } else {
-                f->action_state = m->is_at_fort ? FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT : FIGURE_ACTION_83_SOLDIER_GOING_TO_STANDARD;
+        } else if (!m->is_at_fort) {
+            f->action_state = FIGURE_ACTION_83_SOLDIER_GOING_TO_STANDARD;
+            f->destination_x = m->standard_x;
+            f->destination_y = m->standard_y;
+            f->destination_grid_offset = map_grid_offset(f->destination_x, f->destination_y);
+        } else {
+            f->action_state = FIGURE_ACTION_81_SOLDIER_GOING_TO_FORT;
         }
+
         if (m->num_figures == MAX_FORMATION_FIGURES - 1) {
             m->legion_recruit_type = LEGION_RECRUIT_NONE;
         }
