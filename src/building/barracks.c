@@ -220,12 +220,6 @@ int building_barracks_create_soldier(building *barracks, int x, int y)
     return created;
 }
 
-        if (m->num_figures == MAX_FORMATION_FIGURES - 1) {
-            m->legion_recruit_type = LEGION_RECRUIT_NONE;
-        }
-    }
-
-
 static building *get_unmanned_tower_of_type(building_type type, building *barracks, map_point *road)
 {
     for (building *b = building_first_of_type(type); b; b = b->next_of_type) {
