@@ -224,9 +224,7 @@ int building_barracks_create_soldier(building *barracks, int x, int y)
             m->legion_recruit_type = LEGION_RECRUIT_NONE;
         }
     }
-    formation_calculate_figures();
-    return formation_id ? 1 : 0;
-}
+
 
 static building *get_unmanned_tower_of_type(building_type type, building *barracks, map_point *road)
 {
