@@ -598,7 +598,7 @@ void formation_update_monthly_morale_at_rest(void)
                     if (m->months_from_home > 100) {
                         m->months_from_home = 100;
                     }
-                    formation_change_morale(m, -5);
+                    formation_change_morale(m, 5);
                 }
             }
             update_morale_for_mess_hall();
@@ -670,7 +670,7 @@ void formation_set_home(formation *m, int x, int y)
 
 void formation_retreat(formation *m)
 {
-    m->months_low_morale = 1;
+    m->months_low_morale = 100;
 }
 
 static void clear_figures(void)
