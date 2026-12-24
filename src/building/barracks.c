@@ -172,7 +172,7 @@ static int get_closest_military_academy(const building *fort)
 int building_barracks_create_soldier(building *barracks, int x, int y)
 {
     int created = 0;
-    for (int spawn = 0; spawn < 20; spawn++) {
+    for (int spawn = 0; spawn < 5; spawn++) {
         int formation_id = get_closest_legion_needing_soldiers(barracks);
         if (formation_id <= 0) {
             break;
