@@ -74,8 +74,8 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .sound_type = FIGURE_SOUND_TROOP,
         .max_damage = 150,
         .attack_value = 10,
-        .defense_value = 4,
-        .missile_attack_value = 2,
+        .defense_value = 6,
+        .missile_attack_value = 5,
         .missile_delay = 150,
     },
     [FIGURE_FORT_STANDARD] = {
@@ -512,8 +512,8 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
     [FIGURE_FORT_INFANTRY] = {
         .category = FIGURE_CATEGORY_ARMED | FIGURE_CATEGORY_CITIZEN,
         .max_damage = 150,
-        .attack_value = 8,
-        .defense_value = 4,
+        .attack_value = 10,
+        .defense_value = 6,
         .missile_defense_value = 2,
     },
     [FIGURE_BEGGAR] = {
@@ -528,7 +528,7 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .attack_value = 6,
         .missile_attack_value = 20,
         .missile_delay = 50,
-        .defense_value = 1,
+        .defense_value = 2,
     },
     [FIGURE_ENEMY_CATAPULT] = {
         .category = FIGURE_CATEGORY_HOSTILE,
