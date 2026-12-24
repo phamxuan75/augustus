@@ -418,7 +418,7 @@ void formation_legion_update(void)
         }
         if (formation_has_low_morale(m)) {
             // flee back to fort
-            m->morale = 1; for (int n = 0; n < MAX_FORMATION_FIGURES; n++) {
+            m->morale = 100; for (int n = 0; n < MAX_FORMATION_FIGURES; n++) {
                 figure *f = figure_get(m->figures[n]);
                 if (f->action_state != FIGURE_ACTION_150_ATTACK &&
                     f->action_state != FIGURE_ACTION_149_CORPSE &&
