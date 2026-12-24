@@ -565,7 +565,7 @@ static void update_morale_for_mess_hall(void)
 
         // well-fed bonus
         if (city_data.mess_hall.food_stress_cumulative < 3) {
-            max_morale += 50;
+            max_morale += 100;
         }
 
         // hungry soldiers morale penalty
@@ -670,7 +670,7 @@ void formation_set_home(formation *m, int x, int y)
 
 void formation_retreat(formation *m)
 {
-    m->months_low_morale = 100;
+    m->months_low_morale = 1;
 }
 
 static void clear_figures(void)
