@@ -532,9 +532,9 @@ void formation_update_monthly_morale_deployed(void)
                 if (f->morale <= 20 && !f->months_low_morale && !f->months_very_low_morale) {
                     change_all_morale(-5, 10);
                 }
-                if (f->morale <= 10) {
+                if (f->morale <= 0) {
                     f->months_very_low_morale++;
-                } else if (f->morale <= 20) {
+                } else if (f->morale <= 0) {
                     f->months_low_morale++;
                 }
             }
