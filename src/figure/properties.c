@@ -74,7 +74,7 @@ static const figure_properties properties[FIGURE_TYPE_MAX] = {
         .sound_type = FIGURE_SOUND_TROOP,
         .max_damage = 150,
         .attack_value = 10,
-        .defense_value = 6,
+        .defense_value = 10,
         .missile_attack_value = 5,
         .missile_delay = 150,
     },
